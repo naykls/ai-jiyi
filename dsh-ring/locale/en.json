@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ring",
+    "description": "Ring: a long-term memory layer for an AI: an experience net of neurons and tunnels, impressions, bonds, state and mood, impulses, plus a nightly consolidation run. Adds tools selfmem_recall / remember / thread / state / stats / consolidate / review, and injects a short <selfmem> block each turn (facts, impressions, open threads, state). Data stays local (default ~/.dsh/ring/selfmem.db). Semantic recall and the nightly pass are optional: without them it falls back to keyword recall and waits for the next pass. Turning it off stops injection and all tools; the database is left untouched."
+  }
+}

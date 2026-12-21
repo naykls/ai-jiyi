@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "年轮（Ring）",
+    "description": "年轮：给 AI 自己的一层长期记忆：神经元与隧道组成的经历网、印象、关系、状态与心情、冲动，以及每晚一次整理。注册 7 个工具（selfmem_recall / remember / thread / state / stats / consolidate / review），并在每轮注入一小段 <selfmem>（事实、印象、挂着的话头、状态）。数据全在本机（默认 ~/.dsh/ring/selfmem.db，可在配置里改）。语义检索和每晚整理都是可选的：没配就只用字面检索、整理等下次。关掉就停止注入和工具，数据库不会删。"
+  }
+}
