@@ -1,0 +1,36 @@
+{
+  "name": "dsh-ring",
+  "version": "0.44.0",
+    "type": "module",
+  "description": "Ring（年轮）— 给 AI 自己的一层长期记忆：经历网（神经元+隧道）、印象、关系、状态、情绪与冲动，由它自己判断着写，每晚整理。",
+  "exports": {
+    ".": "./index.js",
+    "./lib/*.mjs": "./lib/*.mjs",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "bin",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "MANUAL.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --test bin/test-ring.mjs bin/test-*.mjs",
+    "smoke": "node bin/smoke.mjs"
+  }
+}

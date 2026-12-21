@@ -1,0 +1,9 @@
+# Ring（年轮）bundle patch
+# 装好之后，在 DSH 的插件配置里把 dbFile / userName / aiName 改成你自己的。
+- insert:
+    - id: ring
+      name: dsh-ring
+      config:
+        dbFile: ''
+        userName: ''
+        aiName: ''
